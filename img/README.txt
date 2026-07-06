@@ -21,13 +21,13 @@ Filenames the tiles currently look for:
     gage-4.png   Past-due gages
     gage-5.png   New calibration entry
 
-  Mold Maintenance, Release & Part Pull Tracker   (already added, real screens)
-    mold-maintenance-overview.png
-    mold-maintenance-counters-rework.png
-    mold-release-alert-part-pull.png
-    mold-release-applied-reset.png
-    mold-release-empty-search.png
-    mold-new-upload.png
+  Asset Release & Rework Tracker   (already added, real screens)
+    asset-release-maintenance-overview.png
+    asset-release-counters-rework.png
+    asset-release-warning-usage.png
+    asset-release-applied-reset.png
+    asset-release-empty-search.png
+    asset-release-new-registration.png
 
 
   Equipment Tracker & Preventive Maintenance System   (already added, real screens)
@@ -41,7 +41,7 @@ Filenames the tiles currently look for:
     equipment-tracker-reports.png
     equipment-tracker-new-equipment.png
 
-  OpsPilot Code App — Manufacturing Operations   (already added, real screens)
+  OpsPilot Code App — Operations Command Center   (already added, real screens)
     opspilot-command-center-kpis.png
     opspilot-command-center-pagination.png
     opspilot-my-schedule-selection.png
@@ -143,5 +143,5 @@ the form's action="..." in index.html.
 
 4) PRIVACY REMINDER
 -------------------
-Before uploading any shop-floor screenshot, blur or crop out real names, serial
+Before uploading any screenshot, blur or crop out real names, serial
 numbers, customer names, and pricing — the site is public once it's on GitHub Pages.
