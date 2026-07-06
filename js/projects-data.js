@@ -1,7 +1,7 @@
 window.PROJECT_DETAILS = {
 "1": {
 "name": "QC Inspection Scheduling and Time Tracking App",
-"area": "Manufacturing Quality & Operations",
+"area": "Quality & Operations",
 "business": "Replace manual QC assignment, inspection status tracking, and elapsed-time spreadsheets with one operational application for daily inspection work.",
 "architecture": "Dataverse task table connected to a model-driven app, custom page/pane user experiences, custom actions for Start/Stop, and Power BI reporting on planned versus actual work.",
 "methodology": "Process mapping, data model design, role-based security, iterative prototype, UAT with QC users, and reporting validation.",
@@ -10,7 +10,7 @@ window.PROJECT_DETAILS = {
 },
 "2": {
 "name": "QC Start/Stop Custom Action Automation",
-"area": "Manufacturing Quality & Operations",
+"area": "Quality & Operations",
 "business": "Ensure inspectors can start and stop inspection sessions consistently without manually editing multiple Dataverse records.",
 "architecture": "Command bar buttons call Dataverse custom actions; C# plugin creates or closes time-tracking records and updates active-session flags.",
 "methodology": "Event-driven design, server-side validation, plugin registration, action testing, and UI enable-rule testing.",
@@ -19,7 +19,7 @@ window.PROJECT_DETAILS = {
 },
 "3": {
 "name": "QC Drop-Off Confirmation Custom Page",
-"area": "Manufacturing Quality & Operations",
+"area": "Quality & Operations",
 "business": "Prevent QC work from starting before parts are physically confirmed as received.",
 "architecture": "A custom page opens from the grid and writes confirmation fields back to Dataverse before the Start action continues.",
 "methodology": "User-flow design, form validation, parameter passing, and controlled navigation between grid and custom page.",
@@ -28,7 +28,7 @@ window.PROJECT_DETAILS = {
 },
 "4": {
 "name": "QC Stop Task Side Pane",
-"area": "Manufacturing Quality & Operations",
+"area": "Quality & Operations",
 "business": "Give inspectors a fast guided experience to close one or multiple inspection tasks with required outcome details.",
 "architecture": "HTML/JavaScript side pane receives selected task IDs, collects outcome-specific data, then executes the Dataverse Stop action.",
 "methodology": "Responsive UI design, command parameter testing, required-field rules, and transactional server-side processing.",
@@ -37,7 +37,7 @@ window.PROJECT_DETAILS = {
 },
 "5": {
 "name": "QC Weekly Capacity and SLA Dashboard",
-"area": "Manufacturing Quality & Operations",
+"area": "Quality & Operations",
 "business": "Help QC managers compare assigned work, actual hours, cycle time, lead time, and SLA performance by week.",
 "architecture": "Power BI model connects to Dataverse tasks and time sessions with planned and actual date relationships.",
 "methodology": "Metric definition, DAX modeling, date table design, validation against operational records, and manager review.",
@@ -46,7 +46,7 @@ window.PROJECT_DETAILS = {
 },
 "6": {
 "name": "QC Manager-Only Security Views",
-"area": "Manufacturing Quality & Operations",
+"area": "Quality & Operations",
 "business": "Restrict sensitive management views so normal users cannot see manager-only inspection data.",
 "architecture": "Dataverse security roles, view visibility, app navigation, and role-based access patterns aligned to QC roles.",
 "methodology": "Security requirement analysis, role matrix design, least-privilege testing, and user impersonation validation.",
@@ -55,7 +55,7 @@ window.PROJECT_DETAILS = {
 },
 "7": {
 "name": "Serial Number Validation and ERP Lookup Flow",
-"area": "Manufacturing Quality & Operations",
+"area": "Quality & Operations",
 "business": "Reduce manual data entry errors by validating serial numbers and automatically populating part metadata.",
 "architecture": "Power Apps form JavaScript calls Power Automate/connector logic to retrieve part, revision, description, and customer details.",
 "methodology": "Input validation, duplicate/mismatch handling, API response mapping, and user alert design.",
@@ -64,7 +64,7 @@ window.PROJECT_DETAILS = {
 },
 "8": {
 "name": "NCR Management and Failure Tracking",
-"area": "Manufacturing Quality & Operations",
+"area": "Quality & Operations",
 "business": "Capture failed inspections and link NCR numbers to quality tasks for follow-up and reporting.",
 "architecture": "QC stop process collects failure information and writes structured NCR fields into Dataverse for reporting.",
 "methodology": "Quality process mapping, failure-status design, mandatory-field logic, and downstream reporting.",
@@ -73,7 +73,7 @@ window.PROJECT_DETAILS = {
 },
 "9": {
 "name": "Pending Engineering Workflow for QC",
-"area": "Manufacturing Quality & Operations",
+"area": "Quality & Operations",
 "business": "Create visibility when inspections are blocked by engineering review instead of leaving work in unclear status.",
 "architecture": "Stop action captures pending engineer, start date, estimated completion, and status values in Dataverse.",
 "methodology": "Exception-process design, field requirement rules, escalation-data capture, and status lifecycle modeling.",
@@ -82,7 +82,7 @@ window.PROJECT_DETAILS = {
 },
 "10": {
 "name": "QC Assignment and Priority Board",
-"area": "Manufacturing Quality & Operations",
+"area": "Quality & Operations",
 "business": "Help supervisors assign inspection work, manage priorities, and keep daily QC activity organized.",
 "architecture": "Dataverse task records surface through model-driven views grouped by assignment, priority, and status.",
 "methodology": "View design, queue-style process modeling, user-role feedback, and operational dashboarding.",
@@ -91,8 +91,8 @@ window.PROJECT_DETAILS = {
 },
 "11": {
 "name": "Work Order and Lot Validation Rules",
-"area": "Manufacturing Quality & Operations",
-"business": "Standardize manufacturing identifiers such as work order, lot, batch, and quantity to reduce downstream quality issues.",
+"area": "Quality & Operations",
+"business": "Standardize operational identifiers such as request number, work order, batch, and quantity to reduce downstream quality issues.",
 "architecture": "Client-side JavaScript and Dataverse validation rules enforce formats and required fields based on inspection type.",
 "methodology": "Data-quality rule gathering, regex validation, form event testing, and error-message refinement.",
 "process": "Users enter work order and lot information; system validates patterns such as 6-digits-3-digits and prevents bad records.",
@@ -100,7 +100,7 @@ window.PROJECT_DETAILS = {
 },
 "12": {
 "name": "Gage Calibration Management System",
-"area": "Manufacturing Quality & Operations",
+"area": "Quality & Operations",
 "business": "Track calibration schedules and compliance for inspection equipment so expired gages do not impact quality.",
 "architecture": "Dataverse or SharePoint-backed app with calibration assets, due dates, owners, reminders, and compliance dashboards.",
 "methodology": "Asset inventory modeling, lifecycle-status design, notification design, and compliance reporting.",
@@ -109,7 +109,7 @@ window.PROJECT_DETAILS = {
 },
 "13": {
 "name": "Kit and Rolls Outlife Tracking",
-"area": "Manufacturing Quality & Operations",
+"area": "Quality & Operations",
 "business": "Monitor material outlife and readiness so expired or at-risk materials are not used in production.",
 "architecture": "Power Apps captures material kit/roll data, Dataverse stores expiration and usage status, and Power Automate sends alerts.",
 "methodology": "Material lifecycle mapping, expiration calculation, exception workflow design, and production-readiness reporting.",
@@ -117,26 +117,26 @@ window.PROJECT_DETAILS = {
 "technologies": "Power Apps; Dataverse; Power Automate; Power BI"
 },
 "14": {
-"name": "Mold Maintenance, Release and Part Pull Tracker",
-"area": "Manufacturing Quality & Operations",
-"business": "Control mold release, rework, and part-pull tracking so technicians know when a mold is OK, when a release is required, and how many parts have been pulled since the last release or rework.",
-"architecture": "Power Apps canvas app over mold records with search/filter screens, edit forms, attachment capture, read-only tracking counters, and a release/part-pull action screen that updates counters and status fields.",
-"methodology": "Mapped the shop-floor mold lifecycle, separated upload, maintenance, and release/part-pull actions into dedicated screens, and designed warning states around release thresholds and rework history.",
-"process": "User uploads a new mold, maintenance users edit the record and rework details, technicians scan or enter an MLD number, review counters, record part pulls, apply releases when required, and the app resets the release counter after release.",
+"name": "Asset Release and Rework Tracker",
+"area": "Quality & Operations",
+"business": "Control asset release, rework, and usage tracking so teams know when a record is OK, when a release is required, and how much activity has happened since the last release or rework.",
+"architecture": "Power Apps canvas app over asset records with search/filter screens, edit forms, attachment capture, read-only tracking counters, and a release/usage action screen that updates counters and status fields.",
+"methodology": "Mapped the frontline asset lifecycle, separated registration, maintenance, and release/usage actions into dedicated screens, and designed warning states around release thresholds and rework history.",
+"process": "User registers a new asset, maintenance users edit the record and rework details, team members scan or enter an asset number, review counters, record usage, apply releases when required, and the app resets the release counter after release.",
 "technologies": "Power Apps Canvas; SharePoint/Dataverse; Power Fx; Attachments; Search and filters; Release counters; Rework tracking"
 },
 "15": {
-"name": "Digital Manufacturing Checklist Automation",
-"area": "Manufacturing Quality & Operations",
+"name": "Digital Operations Checklist Automation",
+"area": "Quality & Operations",
 "business": "Replace paper-based checklists with consistent digital submissions, approvals, and searchable history.",
 "architecture": "Canvas app or model-driven app captures checklist entries; Power Automate routes exceptions and stores evidence.",
 "methodology": "Paper-process conversion, checklist schema design, mobile-friendly UX, and exception-based approvals.",
-"process": "Operator completes checklist, system validates required answers, exceptions trigger notifications, and completed checks become searchable records.",
+"process": "User completes checklist, system validates required answers, exceptions trigger notifications, and completed checks become searchable records.",
 "technologies": "Canvas Apps; Dataverse; SharePoint Lists; Power Automate; Power BI"
 },
 "16": {
 "name": "SQDP Daily Board",
-"area": "Manufacturing Quality & Operations",
+"area": "Quality & Operations",
 "business": "Digitize Safety, Quality, Delivery, and People daily status reporting with visual color indicators.",
 "architecture": "SharePoint lists store daily records and issues; Power BI displays monthly matrix views and color-coded status trends.",
 "methodology": "KPI definition, status taxonomy design, list schema build, and visual dashboard iteration.",
@@ -145,7 +145,7 @@ window.PROJECT_DETAILS = {
 },
 "17": {
 "name": "Safety Incident and Near-Miss Reporting",
-"area": "Manufacturing Quality & Operations",
+"area": "Quality & Operations",
 "business": "Capture safety events, near misses, unsafe acts, and unsafe conditions in a consistent process.",
 "architecture": "SQDP-related list/app captures safety categories with color logic and escalation workflow.",
 "methodology": "Safety taxonomy design, form simplification, notification rules, and management review.",
@@ -154,8 +154,8 @@ window.PROJECT_DETAILS = {
 },
 "18": {
 "name": "Quality NCR Delay Dashboard",
-"area": "Manufacturing Quality & Operations",
-"business": "Show whether quality issues are causing manufacturing delays and where recovery is needed.",
+"area": "Quality & Operations",
+"business": "Show whether quality issues are causing operational delays and where recovery is needed.",
 "architecture": "Quality records feed a Power BI matrix using NCR status and delay impact flags.",
 "methodology": "Metric mapping, status-color rules, data model design, and stakeholder validation.",
 "process": "Quality team records NCR impact; dashboard separates no-delay NCRs from delay-causing NCRs.",
@@ -163,7 +163,7 @@ window.PROJECT_DETAILS = {
 },
 "19": {
 "name": "Delivery Recovery Tracking Board",
-"area": "Manufacturing Quality & Operations",
+"area": "Quality & Operations",
 "business": "Track whether delivery targets are achieved, have recovery plans, or have no recovery path.",
 "architecture": "SharePoint/Power Apps data-entry layer with Power BI color matrix for delivery status.",
 "methodology": "Operational KPI design, exception process mapping, and dashboard refinement.",
@@ -172,8 +172,8 @@ window.PROJECT_DETAILS = {
 },
 "20": {
 "name": "People Absence Impact Tracker",
-"area": "Manufacturing Quality & Operations",
-"business": "Make unplanned absence impacts visible so teams can distinguish no-impact absences from production-impacting absences.",
+"area": "Quality & Operations",
+"business": "Make unplanned absence impacts visible so teams can distinguish no-impact absences from service-impacting absences.",
 "architecture": "SQDP People list stores daily workforce status and Power BI summarizes impact trends.",
 "methodology": "Status-rule design, daily-entry workflow, and management reporting.",
 "process": "Supervisor records people status; system classifies the day as on plan, absence no impact, or absence with impact.",
@@ -181,8 +181,8 @@ window.PROJECT_DETAILS = {
 },
 "21": {
 "name": "IoT OEE Runtime Monitoring System",
-"area": "Manufacturing Quality & Operations",
-"business": "Capture machine runtime hours automatically for OEE and production analysis instead of relying on manual logs.",
+"area": "Quality & Operations",
+"business": "Capture equipment runtime hours automatically for utilization and operations analysis instead of relying on manual logs.",
 "architecture": "Wireless runtime sensor data flows through a gateway/API layer into Dataverse and Power BI dashboards.",
 "methodology": "Device-to-cloud architecture planning, data schema design, gateway capacity evaluation, and reporting model design.",
 "process": "Runtime sensor captures machine activity; gateway transmits data; Dataverse stores readings; Power BI calculates runtime and availability metrics.",
@@ -190,7 +190,7 @@ window.PROJECT_DETAILS = {
 },
 "22": {
 "name": "Equipment Runtime Gateway Capacity Design",
-"area": "Manufacturing Quality & Operations",
+"area": "Quality & Operations",
 "business": "Plan how to scale machine runtime monitoring across hundreds of equipment assets.",
 "architecture": "Gateway topology, device grouping, API ingestion, Dataverse storage, and reporting architecture for large equipment fleets.",
 "methodology": "Capacity planning, device inventory mapping, sampling-frequency decisions, and data-retention planning.",
@@ -344,7 +344,7 @@ window.PROJECT_DETAILS = {
 "39": {
 "name": "Part Numbering App",
 "area": "Dataverse Apps & Automation",
-"business": "Generate and control part numbering so engineering and manufacturing data stays consistent.",
+"business": "Generate and control item numbering so engineering and operations data stays consistent.",
 "architecture": "Power Apps interface with Dataverse sequence/configuration tables and validation automation.",
 "methodology": "Numbering rule discovery, sequence design, duplicate prevention, and user testing.",
 "process": "User requests a part number; system validates category and generates the next controlled identifier.",
@@ -558,10 +558,10 @@ window.PROJECT_DETAILS = {
 "technologies": "Microsoft 365 Copilot; Agent Builder; SharePoint; Microsoft Graph; Permissions"
 },
 "63": {
-"name": "Manufacturing Agent Examples in Agent Builder",
+"name": "Business Operations Agent Examples in Agent Builder",
 "area": "Copilot, AI & Knowledge Agents",
-"business": "Design role-specific agents for manufacturing teams such as SOP help, quality lookup, maintenance help, and project status.",
-"architecture": "Each agent uses SharePoint/Dataverse knowledge and scoped instructions for a specific manufacturing workflow.",
+"business": "Design role-specific agents for business teams such as SOP help, quality lookup, maintenance help, and project status.",
+"architecture": "Each agent uses SharePoint/Dataverse knowledge and scoped instructions for a specific business workflow.",
 "methodology": "Use-case selection, knowledge-source preparation, instruction writing, testing, and rollout planning.",
 "process": "Select scenario, prepare documents/data, configure agent, test sample questions, and publish to users.",
 "technologies": "Microsoft 365 Copilot; Agent Builder; SharePoint; Dataverse; Teams"
@@ -704,7 +704,7 @@ window.PROJECT_DETAILS = {
 "79": {
 "name": "Department Site Navigation and Permissions",
 "area": "SharePoint & Microsoft 365",
-"business": "Organize manufacturing departments such as Engineering, QC, Production, Purchasing, and Shipping into clear SharePoint areas.",
+"business": "Organize business departments such as Engineering, Quality, Operations, Purchasing, and Customer Support into clear SharePoint areas.",
 "architecture": "Department sites/libraries use security groups, navigation, and consistent document structures.",
 "methodology": "Stakeholder mapping, permission matrix, content inventory, and governance documentation.",
 "process": "Departments get sites/libraries; owners manage content; users access only the areas they need.",
@@ -731,7 +731,7 @@ window.PROJECT_DETAILS = {
 "82": {
 "name": "Sales and Engineering Document Management Architecture",
 "area": "SharePoint & Microsoft 365",
-"business": "Create a clean file structure for sales, engineering, CAD, and manufacturing documents.",
+"business": "Create a clean file structure for sales, engineering, design, and operations documents.",
 "architecture": "SharePoint libraries and folders align to Dynamics/Power Platform records, teams, and security needs.",
 "methodology": "Content lifecycle mapping, taxonomy design, permissions planning, and adoption guidance.",
 "process": "Documents are stored by customer/project/item/category; links or metadata connect them to business records.",
@@ -1019,7 +1019,7 @@ window.PROJECT_DETAILS = {
 ,
 "114": {
 "name": "NCR Control Center and Approval Workflow",
-"area": "Manufacturing Quality & Operations",
+"area": "Quality & Operations",
 "business": "Centralize nonconformance records so quality users can create, review, disposition, route supplier/training actions, capture evidence, and approve NCRs from one controlled application instead of spreadsheets and email.",
 "architecture": "Power Apps canvas experience over structured NCR data, with search-first list screens, KPI tiles, detail panels, multi-step workflow screens, attachment controls, and an approval workbench connected to the underlying NCR records and routing fields.",
 "methodology": "Mapped the quality NCR lifecycle end to end, separated each business stage into a focused screen, designed role-specific navigation for quality users and approvers, added validation/evidence capture, and iterated on screens for fast triage and controlled closure.",
@@ -1061,7 +1061,7 @@ window.PROJECT_DETAILS = {
 ,
 "118": {
 "name": "Equipment Tracker and Preventive Maintenance System",
-"area": "Manufacturing Quality & Operations",
+"area": "Quality & Operations",
 "business": "Centralize equipment assets, preventive-maintenance criteria, scheduled work, completed maintenance records, escalations, and reporting so maintenance teams can manage equipment health from one controlled app.",
 "architecture": "Power Apps canvas front end organized around MaintenancePro navigation: dashboard, equipment register, criteria/tasks, maintenance schedule, maintenance records, escalations, reports, departments, users/roles, and settings. The app works over structured equipment and maintenance records with search, filters, KPI cards, list views, form screens, and reporting summaries.",
 "methodology": "Split the maintenance process into asset master data, maintenance rules, scheduled work, actual maintenance records, escalations, and reporting. Built dashboard-first visibility, then added searchable operational tables and form screens for creating equipment and criteria records.",
