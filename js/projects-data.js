@@ -1068,5 +1068,15 @@ window.PROJECT_DETAILS = {
 "process": "Maintenance users create equipment records, define preventive-maintenance criteria and frequency rules, schedule maintenance, log completed maintenance work and new hours, track escalations when work is overdue or blocked, and review reports for completion rate, active escalations, total hours, and equipment distribution by department.",
 "technologies": "Power Apps Canvas; Power Fx; Equipment register; Preventive maintenance schedules; Criteria and task rules; Maintenance records; Escalation tracking; Reports; Role-based navigation"
 }
+,
+"119": {
+"name": "Microsoft 365 Copilot Adoption, Governance & Measurement Program",
+"area": "Copilot, AI & Knowledge Agents",
+"business": "Turn Microsoft 365 Copilot from a licensed tool into a governed, measurable adoption program with practical prompts, enablement assets, and executive-ready impact reporting.",
+"architecture": "The program combines a reusable prompt library, Microsoft Purview and DSPM governance controls, DLP-style protection layers, Copilot Dashboard measurement, M365 Admin Center adoption signals, Power Automate pilot automations, and a phased adoption campaign.",
+"methodology": "Started with the business adoption problem, built prompt assets users can apply immediately, layered governance controls around sensitive content and oversharing risk, measured usage with adoption dashboards, and translated pilot results into a scalable enterprise rollout model.",
+"process": "Discover workflows and baseline KPIs, build prompt libraries and governance controls, launch awareness and enablement, reinforce wins through Teams/newsletter-style updates, measure adoption and impact, then scale the pattern to additional teams and regions.",
+"technologies": "Microsoft 365 Copilot; Copilot Dashboard; M365 Admin Center; Microsoft Purview; DSPM; DLP; Sensitivity Labels; Power Automate; SharePoint; Teams; Prompt Library; Adoption Campaign"
+}
 
 };

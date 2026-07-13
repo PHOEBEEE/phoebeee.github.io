@@ -88,6 +88,15 @@ Filenames the tiles currently look for:
     employee-leave-new-request.png
     employee-leave-my-requests.png
 
+
+  Microsoft 365 Copilot Adoption, Governance & Measurement Deck   (already added, rendered slide screens)
+    copilot-adoption-prompt-library.png
+    copilot-adoption-ai-governance.png
+    copilot-adoption-measurement.png
+    copilot-adoption-enterprise-scale.png
+    copilot-adoption-campaign.png
+    copilot-adoption-roadmap.png
+
   Copilot Cowork Project Portfolio Widgets   (already added, real widget screens)
     cowork-portfolio-explorer-summary.png
     cowork-portfolio-explorer-expanded.png
