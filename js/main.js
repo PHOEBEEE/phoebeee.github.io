@@ -1,5 +1,5 @@
 /* =========================================================
-   Phoebe Noubissi — Portfolio interactions
+   Phoebe Noubissi, Portfolio interactions
    ========================================================= */
 (function () {
   'use strict';

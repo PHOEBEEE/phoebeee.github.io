@@ -669,3 +669,14 @@ mark { background: color-mix(in srgb, var(--brand-2) 35%, transparent); color: i
 
 .nav__name { white-space: nowrap; }
 @media (min-width: 961px) { .nav__links { gap: .15rem; } .nav__link { padding-left: .6rem; padding-right: .6rem; } }
+
+/* ===== Quick fixes: new series card, back to top ===== */
+.post--new { border-color: rgba(217,119,87,.55) !important; box-shadow: 0 14px 34px -22px rgba(217,119,87,.7); }
+.post--new .post__tag { color: #c2410c; }
+.post__title a { color: inherit; text-decoration: none; }
+.post__title a:hover { text-decoration: underline; }
+.to-top { position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 60; width: 48px; height: 48px; display: grid; place-items: center;
+  border-radius: 50%; background: var(--brand); color: var(--brand-ink); font-size: 1.3rem; font-weight: 800; text-decoration: none;
+  box-shadow: 0 10px 24px -10px rgba(79,70,229,.8); border: 2px solid #fff; }
+.to-top:hover { filter: brightness(1.1); }
+.to-top:focus-visible { outline: 3px solid var(--brand-2); outline-offset: 2px; }

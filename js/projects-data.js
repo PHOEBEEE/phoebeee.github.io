@@ -945,7 +945,7 @@ window.PROJECT_DETAILS = {
 "technologies": "Application Insights; KQL; Azure; Telemetry; Dashboard Workbook"
 },
 "106": {
-"name": "MCP Interactive UI Samples — Testing & Security",
+"name": "MCP Interactive UI Samples, Testing & Security",
 "area": "Copilot, AI & Knowledge Agents",
 "business": "Tests Microsoft's MCP interactive-UI sample servers with the MCP Inspector and hardens them before building a custom ProjectHub MCP.",
 "architecture": "",
@@ -965,7 +965,7 @@ window.PROJECT_DETAILS = {
 "108": {
 "name": "Agent Builder vs Copilot Studio Decision Guide",
 "area": "Copilot, AI & Knowledge Agents",
-"business": "Guidance on which tool a Microsoft 365 Copilot license should use — Agent Builder vs Copilot Studio — for a given agent.",
+"business": "Guidance on which tool a Microsoft 365 Copilot license should use, Agent Builder vs Copilot Studio, for a given agent.",
 "architecture": "",
 "methodology": "",
 "process": "",
