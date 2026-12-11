@@ -626,3 +626,24 @@ mark { background: color-mix(in srgb, var(--brand-2) 35%, transparent); color: i
 }
 .artifact-card strong { display:block; color: var(--text); margin-bottom: .25rem; }
 .artifact-card span { display:block; color: var(--text-faint); font-size: .84rem; line-height: 1.5; }
+
+/* ===== Fast to scan (js/scan.js): tabs for Projects and Gallery, case study toggle ===== */
+.tabs { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1.5rem; }
+.tabs__btn { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; padding: .5rem 1rem; border-radius: 999px;
+  border: 1px solid var(--border); background: var(--surface); color: inherit; font: inherit; font-weight: 600; font-size: .92rem; cursor: pointer;
+  transition: background .2s ease, color .2s ease, border-color .2s ease; }
+.tabs__btn em { font-style: normal; font-size: .78rem; padding: .05rem .45rem; border-radius: 999px; background: var(--border); }
+.tabs__btn:hover { border-color: var(--brand); }
+.tabs__btn[aria-selected="true"] { background: var(--brand); border-color: var(--brand); color: var(--brand-ink); }
+.tabs__btn[aria-selected="true"] em { background: rgba(255,255,255,.25); }
+.tabs__btn:focus-visible { outline: 3px solid var(--brand-2); outline-offset: 2px; }
+.cluster[hidden], .proj-gallery[hidden] { display: none !important; }
+.case__more { margin: .4rem 0 1rem; }
+.case__more summary { display: inline-flex; align-items: center; min-height: 44px; padding: .45rem 1rem; border-radius: 999px; cursor: pointer;
+  font-weight: 600; color: var(--brand); border: 1px solid var(--border); list-style: none; }
+.case__more summary::-webkit-details-marker { display: none; }
+.case__more summary::after { content: "+"; margin-left: .5rem; font-weight: 700; }
+.case__more[open] summary::after { content: "-"; }
+.case__more[open] summary { margin-bottom: .6rem; }
+.case[hidden] { display: none !important; }
+.work__more { display: flex; margin: 1rem auto 0; }
